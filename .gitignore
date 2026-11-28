@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Confidential research data
+data/
+*.csv
+*.oct
+
+# Generated outputs
+results/
+workbooks/
+*.xlsx
+
+# Local application preferences
+config.json
+
+# macOS files
+.DS_Store
